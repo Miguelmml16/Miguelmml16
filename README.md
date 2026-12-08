@@ -65,58 +65,9 @@ Me gusta construir cosas que la gente **de verdad usa** — no solo tareas que s
 
 ## 🚀 Proyectos principales
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Miguelmml16/Gestion-de-Aeropuertos"><img src="https://raw.githubusercontent.com/Miguelmml16/portfolio/main/public/projects/airport-graph.png" alt="Airport Graph" width="100%"></a>
-      <h3>✈️ Gestión de Aeropuertos</h3>
-      Aeropuertos y vuelos modelados como grafo dirigido, con los algoritmos animados en un lienzo interactivo: BFS, DFS, Dijkstra, Kosaraju y Kruskal + Union-Find. Contraseñas con PBKDF2 y pruebas en JUnit 5.
-      <br><br>
-      <img src="https://img.shields.io/badge/Java_21-000?style=flat-square&logo=openjdk&logoColor=white">
-      <img src="https://img.shields.io/badge/JavaFX-000?style=flat-square&logo=openjdk&logoColor=ED8B00">
-      <img src="https://img.shields.io/badge/Maven-000?style=flat-square&logo=apachemaven&logoColor=C71A36">
-      <img src="https://img.shields.io/badge/JUnit_5-000?style=flat-square&logo=junit5&logoColor=25A162">
-      <br><br>
-      📦 <a href="https://github.com/Miguelmml16/Gestion-de-Aeropuertos"><b>Gestion-de-Aeropuertos</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Miguelmml16/BiblioRedApp"><img src="https://raw.githubusercontent.com/Miguelmml16/portfolio/main/public/projects/bibliored.png" alt="BiblioRed" width="100%"></a>
-      <h3>📚 BiblioRed</h3>
-      Sistema web para bibliotecas comunitarias: catálogo, socios y préstamos con CRUD completo, reportes y la regla de préstamo/devolución dentro del modelo. Arranca en SQLite y migra a MySQL.
-      <br><br>
-      <img src="https://img.shields.io/badge/Django-000?style=flat-square&logo=django&logoColor=white">
-      <img src="https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=3776AB">
-      <img src="https://img.shields.io/badge/Bootstrap_5-000?style=flat-square&logo=bootstrap&logoColor=7952B3">
-      <img src="https://img.shields.io/badge/MySQL-000?style=flat-square&logo=mysql&logoColor=4479A1">
-      <br><br>
-      📦 <a href="https://github.com/Miguelmml16/BiblioRedApp"><b>BiblioRedApp</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <table>
-        <tr>
-          <td width="55%" valign="top">
-            <a href="https://portfolio-bice-three-51.vercel.app"><img src="./assets/portfolio.svg" alt="Portafolio" width="100%"></a>
-          </td>
-          <td width="45%" valign="top">
-            <h3>🖤 Portafolio personal</h3>
-            Mi portafolio editorial en blanco y negro: bilingüe (ES/EN), modo día/noche sin parpadeo, accesible, con SEO y una ficha técnica para cada proyecto.
-            <br><br>
-      <img src="https://img.shields.io/badge/Next.js_14-000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=3178C6">
-      <img src="https://img.shields.io/badge/Tailwind-000?style=flat-square&logo=tailwindcss&logoColor=06B6D4">
-      <img src="https://img.shields.io/badge/Framer_Motion-000?style=flat-square&logo=framer&logoColor=white">
-      <img src="https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white">
-            <br><br>
-            🌐 <a href="https://portfolio-bice-three-51.vercel.app"><b>Ver en vivo</b></a> &nbsp;·&nbsp;
-            📦 <a href="https://github.com/Miguelmml16/portfolio"><b>portfolio</b></a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+- **[✈️ Gestión de Aeropuertos](https://github.com/Miguelmml16/Gestion-de-Aeropuertos)** — Aeropuertos y vuelos como grafo dirigido, con BFS, DFS, Dijkstra, Kosaraju y Kruskal animados en JavaFX. `Java 21` `JavaFX` `JUnit 5`
+- **[📚 BiblioRed](https://github.com/Miguelmml16/BiblioRedApp)** — Sistema web para bibliotecas comunitarias: catálogo, socios, préstamos y reportes. `Django` `Python` `MySQL`
+- **[🖤 Portafolio](https://portfolio-bice-three-51.vercel.app)** — Mi portafolio bilingüe en blanco y negro, con modo día/noche ([repo](https://github.com/Miguelmml16/portfolio)). `Next.js` `TypeScript` `Tailwind`
 
 > 🏆 **Hackathon:** 1er lugar entre 60+ equipos en **Agentic Scale 2026** con [Brokeate](https://brokeate-web.vercel.app), un roboasesor con IA hecho en 48 horas ([app](https://github.com/raydan90s/BROKEATE-APP) · [backend](https://github.com/raydan90s/BROKEATE-BACKEND) · [web](https://github.com/raydan90s/BROKEATE-WEB)).
 
@@ -165,31 +116,9 @@ Me gusta construir cosas que la gente **de verdad usa** — no solo tareas que s
 
 <br>
 
-## 📈 GitHub Analytics
+## 🌎 Languages
 
-<div align="center">
-<a href="https://github.com/Miguelmml16">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Miguelmml16&theme=github_dark">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Miguelmml16&theme=github" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Miguelmml16&theme=github_dark">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Miguelmml16&theme=github" alt="Lenguajes más usados">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Miguelmml16&hide_border=true&background=0a0a0a&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=fafafa&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b">
-    <img src="https://streak-stats.demolab.com?user=Miguelmml16&hide_border=true&background=fafafa&ring=0a0a0a&fire=0a0a0a&currStreakNum=0a0a0a&sideNums=0a0a0a&currStreakLabel=0a0a0a&sideLabels=6b6b6b&dates=6b6b6b&stroke=d4d4d4" alt="GitHub streak">
-  </picture>
-</a>
-</div>
-
-<br>
-
-## 🌎 Idiomas
-
-🇪🇨 Español — nativo &nbsp;·&nbsp; 🇺🇸 Inglés — B2 (Michigan English Test) &nbsp;·&nbsp; 🇫🇷 Francés — básico
+🇪🇨 Spanish — Native &nbsp;·&nbsp; 🇺🇸 English — B2 Advanced &nbsp;·&nbsp; 🇫🇷 French — Basic
 
 <br>
 
