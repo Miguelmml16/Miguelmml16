@@ -170,12 +170,12 @@ Me gusta construir cosas que la gente **de verdad usa** — no solo tareas que s
 <div align="center">
 <a href="https://github.com/Miguelmml16">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=Miguelmml16&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&text_color=8a8a8a&icon_color=fafafa">
-    <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Miguelmml16&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=fafafa&title_color=0a0a0a&text_color=6b6b6b&icon_color=0a0a0a" alt="GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Miguelmml16&theme=github_dark">
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Miguelmml16&theme=github" alt="GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Miguelmml16&layout=compact&langs_count=6&hide_border=true&bg_color=0a0a0a&title_color=fafafa&text_color=8a8a8a">
-    <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Miguelmml16&layout=compact&langs_count=6&hide_border=true&bg_color=fafafa&title_color=0a0a0a&text_color=6b6b6b" alt="Top languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Miguelmml16&theme=github_dark">
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Miguelmml16&theme=github" alt="Lenguajes más usados">
   </picture>
   <br>
   <picture>
